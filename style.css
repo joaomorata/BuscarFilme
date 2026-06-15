@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#poster {
+    width: 200px;
+    margin-top: 20px;
+}
+
+#titulo {
+    margin-top: 10px;
+}
+
+#descricao {
+    width: 400px;
+    margin: 10px auto;
+}
